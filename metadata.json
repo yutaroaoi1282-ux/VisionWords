@@ -1,0 +1,6 @@
+{
+  "name": "VisionWords",
+  "description": "Tablet-optimized English vocabulary application with interactive handwriting practice, speech synthesis, Ebbinghaus forgetting curve tracking, and Vision P-Mode sorting & active recall.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
